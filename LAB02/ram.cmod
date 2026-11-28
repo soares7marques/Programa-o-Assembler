@@ -1,0 +1,49 @@
+CNR2202990601001
+# Module
+# ******
+0 CM= "ist.ac.simulador.nucleo.SCompoundModule" Name= "Arch Root" Gui= "null" NB= 0 NM= 6 NC= 4
+  # Connections
+  0 C= "ist.ac.simulador.nucleo.SConnection" Name= "Ccfee" NBits= 8 NSegments= 1
+    Po= "11c60a5d2ba-0" Pd= "11c60a51584-0" Np= 4
+      X= 257 Y= 151
+      X= 331 Y= 151
+      X= 331 Y= 175
+      X= 389 Y= 175
+  1 C= "ist.ac.simulador.nucleo.SConnection" Name= "Ced0" NBits= 1 NSegments= 1
+    Po= "11c60a5b4fd-0" Pd= "11c60a515d2" Np= 4
+      X= 257 Y= 279
+      X= 333 Y= 279
+      X= 333 Y= 235
+      X= 389 Y= 235
+  2 C= "ist.ac.simulador.nucleo.SConnection" Name= "C4bfa" NBits= 8 NSegments= 2
+    Po= "11c60a86cf5-0" Pd= "11c60a51594" Np= 2
+      X= 565 Y= 175
+      X= 499 Y= 175
+    Po= "11c60bbfe91-0" Pd= "11c60a51594" Np= 5
+      X= 717 Y= 175
+      X= 717 Y= 132
+      X= 539 Y= 132
+      X= 539 Y= 175
+      X= 499 Y= 175
+  3 C= "ist.ac.simulador.nucleo.SConnection" Name= "Cd55b" NBits= 8 NSegments= 1
+    Po= "11c60a5e013-0" Pd= "11c60a515b3" Np= 2
+      X= 257 Y= 215
+      X= 389 Y= 215
+  # Bridges
+  # Modules
+  0 M= "ist.ac.simulador.modules.ModuleMemoryTwoDataBusCsWr" Name= "RAM" NPorts= 5 Conf= "8@10" X= 384 Y= 160
+       P= "A7..A0" CIn= 0 NBit= 8 StBit= 0 StConnBit= 0 PId= "11c60a51584-0" Fixed= -1
+       P= "CS" CIn= -1 NBit= 1 StBit= 0 StConnBit= 0 PId= "11c60a515c3" Fixed= 0
+       P= "DATA_IN" CIn= 3 NBit= 8 StBit= 0 StConnBit= 0 PId= "11c60a515b3" Fixed= -1
+       P= "DATA_OUT" CIn= 2 NBit= 8 StBit= 0 StConnBit= 0 PId= "11c60a51594" Fixed= -1
+       P= "WR" CIn= 1 NBit= 1 StBit= 0 StConnBit= 0 PId= "11c60a515d2" Fixed= -1
+  1 M= "ist.ac.simulador.modules.ModuleToggleButtons" Name= "Escreve" NPorts= 1 Conf= "1@3" X= 152 Y= 264
+       P= "OUT" CIn= 1 NBit= 1 StBit= 0 StConnBit= 0 PId= "11c60a5b4fd-0" Fixed= -1
+  2 M= "ist.ac.simulador.modules.ModuleInput" Name= "Endereço" NPorts= 1 Conf= "8@3" X= 152 Y= 136
+       P= "OUT" CIn= 0 NBit= 8 StBit= 0 StConnBit= 0 PId= "11c60a5d2ba-0" Fixed= -1
+  3 M= "ist.ac.simulador.modules.ModuleInput" Name= "Dados entrada" NPorts= 1 Conf= "8@3" X= 152 Y= 200
+       P= "OUT" CIn= 3 NBit= 8 StBit= 0 StConnBit= 0 PId= "11c60a5e013-0" Fixed= -1
+  4 M= "ist.ac.simulador.modules.ModuleHexaDisplay" Name= "Data_out 7-4" NPorts= 1 Conf= "4@3" X= 560 Y= 160
+       P= "IN" CIn= 2 NBit= 4 StBit= 0 StConnBit= 4 PId= "11c60a86cf5-0" Fixed= -1
+  5 M= "ist.ac.simulador.modules.ModuleHexaDisplay" Name= "Data_out 3-0" NPorts= 1 Conf= "4@3" X= 712 Y= 160
+       P= "IN" CIn= 2 NBit= 4 StBit= 0 StConnBit= 0 PId= "11c60bbfe91-0" Fixed= -1
